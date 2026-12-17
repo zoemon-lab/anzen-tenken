@@ -1,0 +1,27 @@
+{
+  "name": "アンゼンテンケン｜毎月の安全点検と修繕依頼",
+  "short_name": "アンゼンテンケン",
+  "description": "場所：名前・種類（普通教室・特別教室・体育館・校庭・トイレ・廊下階段・その他）・担当の先生。項目：種類ごとの点検項目（例：普通教室＝床・壁・天井／窓ガラス・サッシ／照明・コンセント／机いす／掲示物の画びょう／避難経路）、全部の場所に共通の項",
+  "id": "/anzen-tenken/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#ca8a04",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
